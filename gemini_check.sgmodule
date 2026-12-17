@@ -1,0 +1,13 @@
+#!name=Gemini可用测试
+#!desc=免 MITM 检测 Gemini 出口地区可用性，支持打开自动提醒与首页面板手动检测
+
+[Panel]
+Gemini可用测试 = script-name=Gemini-Panel-Check, update-interval=-1
+
+[Rule]
+# 仅借用规则触发旁路检测，脚本始终返回 matched: false，不影响你原本的分流
+SCRIPT,Gemini-Auto-Check,DIRECT
+
+[Script]
+Gemini-Auto-Check = type=rule, timeout=10, script-path=gemini_check.js
+Gemini-Panel-Check = type=generic, timeout=10, script-path=gemini_check.js
