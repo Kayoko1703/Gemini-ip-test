@@ -9,5 +9,5 @@ Gemini可用测试 = script-name=Gemini-Panel-Check, update-interval=-1
 SCRIPT,Gemini-Auto-Check,DIRECT
 
 [Script]
-Gemini-Auto-Check = type=rule, timeout=10, script-path=gemini_check.js
-Gemini-Panel-Check = type=generic, timeout=10, script-path=gemini_check.js
+Gemini-Auto-Check = type=rule, timeout=10, script-path=https://raw.githubusercontent.com/Kayoko1703/Gemini-ip-test/refs/heads/main/gemini_check.js
+Gemini-Panel-Check = type=generic, timeout=10, script-path=https://raw.githubusercontent.com/Kayoko1703/Gemini-ip-test/refs/heads/main/gemini_check.js
