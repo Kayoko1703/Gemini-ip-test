@@ -1,6 +1,6 @@
 /**
  * Surge 二合一脚本 v5（免 MITM 版）：Gemini可用测试
- * 打开 Gemini 自动检测不可用弹窗 + 首页 Panel 手动检测（已去除延迟显示）
+ * 打开 Gemini 自动检测不可用弹窗 + 首页 Panel 手动检测
  */
 
 const TARGET_HOST = "robinfrontend-pa.googleapis.com";
